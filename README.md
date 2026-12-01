@@ -1,2 +1,55 @@
-# BusinessIT_Analyst_Trading
-A portfolio to showcase my Business + IT Analyst Skills
+# Trading Business Analysis: A Business + IT Analyst Case Study
+
+A portfolio project that uses business and IT analysis to evaluate whether my trading hobby can become a sustainable small business.
+
+## Purpose
+The purpose of this project is to analyze an old intraday trading strategy I used and determine whether it could support a small trading business. It also gives hiring managers, employers, and recruiters an overview of my Business + IT Analysis skills and shows that I can help a company improve how its business runs.
+
+## Background
+I've been studying intraday (retail) trading for a little over two years. I've enjoyed the ups, downs, wins, and losses. As I've developed my craft, I started taking it more seriously and I'm considering turning it from a hobby into a business. Before taking that leap, I want a clear plan on the same way any new business should start with one. This project lets me do both: analyze a possible trading business while practicing my business and IT analysis skills.
+
+⚠️ Note: This project uses a strategy I no longer trade. My current strategy is not shared here. ⚠️
+
+## Goals
+Success will be measured by the following:
+1. Reach a clear go/no-go decision on turning my trading hobby into a business
+2. Show employers, hiring managers, and recruiters that I have the skills, experience, and knowledge to contribute to a business or IT analysis team
+3. Learn new tools and techniques along the way
+4. Complete the project by December 31, 2026
+
+## Scope
+
+### In Scope
+- Analyzing the hobby-to-business decision through the planned deliverables
+- Backtesting: The backtest will test the EMA entry, stop loss, and take-profit rules on 1 contract of MYM or MES, 9:30am to 3pm, from 9/1/26 to 11/30/26. Trades are taken only when the 9, 21, and 50 EMAs are all above (long) or all below (short) the 200 EMA. Risk management includes a max daily loss of $250.
+
+### Out of Scope
+- My current strategy, which is private
+- Supertrend, Volume Fair Value Gaps, and Support/Resistance levels. These were used as "helpers," not to decide whether to enter a trade, so the analysis covers only the EMA (exponential moving average) rules.
+- SQL analysis (planned for Phase 2 in January 2027)
+- Legal, tax, brokerage, or financial advice. I'm not a licensed professional in any of these areas.
+
+## Planned Deliverables
+1. Business Case
+2. Stakeholder Analysis
+3. Current State vs. Future State Analysis
+4. Process Maps
+5. Business Requirements Document (BRD)
+6. Systems and Tools Inventory
+7. Functional and Non-Functional Requirements
+8. User Stories with Acceptance Criteria
+9. Data Flow Diagram and Data Dictionary
+10. KPI Dashboard (Power BI)
+11. Risk Register
+12. Go/No-Go Recommendation and Lessons Learned
+
+## Tools
+- Pine Script / TradingView
+- Excel
+- Power BI
+- Lucidchart
+- GitHub / Markdown
+- SQL (Phase 2, January 2027)
+
+## ⚠️ Disclaimer
+This is a business analysis case study. It is not trading or financial advice. Please do not use this repository as a reference for trading or any other financial decision.
