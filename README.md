@@ -30,7 +30,7 @@ Success will be measured by the following:
 - Legal, tax, brokerage, or financial advice. I'm not a licensed professional in any of these areas.
 
 ## Planned Deliverables
-1. Business Case
+1. [Business Case](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Business-Case)
 2. Stakeholder Analysis
 3. Current State vs. Future State Analysis
 4. Process Maps
