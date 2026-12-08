@@ -34,14 +34,15 @@ Success will be measured by the following:
 2. Stakeholder Analysis
 3. Current State vs. Future State Analysis
 4. Process Maps
-5. Business Requirements Document (BRD)
-6. Systems and Tools Inventory
-7. Functional and Non-Functional Requirements
-8. User Stories with Acceptance Criteria
-9. Data Flow Diagram and Data Dictionary
-10. KPI Dashboard (Power BI)
-11. Risk Register
-12. Go/No-Go Recommendation and Lessons Learned
+5. Business Rules (backtest rules)
+6. Business Requirements Document (BRD)
+7. Systems and Tools Inventory
+8. Functional and Non-Functional Requirements
+9. User Stories with Acceptance Criteria
+10. Data Flow Diagram and Data Dictionary
+11. KPI Dashboard (Power BI)
+12. Risk Register
+13. Go/No-Go Recommendation and Lessons Learned
 
 ## Tools
 - Pine Script / TradingView
