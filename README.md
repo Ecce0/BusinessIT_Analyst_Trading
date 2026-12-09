@@ -21,7 +21,7 @@ Success will be measured by the following:
 
 ### In Scope
 - Analyzing the hobby-to-business decision through the planned deliverables
-- Backtesting: The backtest will test the EMA entry, stop loss, and take-profit rules on 1 contract of MES, 9:30am to 3pm, from 9/1/26 to 11/30/26. Trades are taken only when the 9, 21, and 50 EMAs are all above (long) or all below (short) the 200 EMA. Risk management includes a max daily loss of $250.
+- Backtesting: The backtest will test the EMA entry, stop loss, and take-profit rules on 1 contract of MES, 10Min Chart, 9:30am to 3pm, from 9/1/26 to 11/30/26. Trades are taken only when the 9, 21, and 50 EMAs are all above (long) or all below (short) the 200 EMA. Risk management includes a max daily loss of $250.
 
 ### Out of Scope
 - My current strategy, which is private
