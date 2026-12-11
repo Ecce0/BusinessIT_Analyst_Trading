@@ -1,6 +1,6 @@
 # Trading Business Analysis: A Business + IT Analyst Case Study
 
-An on-going portfolio project that uses business and IT analysis to evaluate whether my trading hobby can become a sustainable small business (Phase 1 deadline 12-31-26; Phase 2 deadline 1-31-26).
+An on-going portfolio project that uses business and IT analysis to evaluate whether my trading hobby can become a sustainable small business (Phase 1 deadline 12-31-26; Phase 2 deadline 1-31-27).
 
 ## Purpose
 The purpose of this project is to analyze an old intraday trading strategy I used and determine whether it could support a small trading business. It also gives hiring managers, employers, and recruiters an overview of my Business + IT Analysis skills and shows that I can help a company improve how its business runs.
