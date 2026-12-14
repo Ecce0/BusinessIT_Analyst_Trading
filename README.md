@@ -32,7 +32,7 @@ Success will be measured by the following:
 ## Planned Deliverables
 1. [Business Case](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Business-Case)
 2. [Stakeholder Analysis](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Stakeholders)
-3. Current State vs. Future State Analysis
+3. [Current State vs. Future State Analysis](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Current-State-vs.-Future-State-Analysis)
 4. Process Maps
 5. [Business Rules (backtest rules)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Business-Rules-(Backtest-Rules))
 6. [Backtest Results](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Backtest-Results-%E2%80%90-Draft)
