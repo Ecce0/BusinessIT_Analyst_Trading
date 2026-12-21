@@ -36,7 +36,7 @@ Success will be measured by the following:
 4. [Process Maps](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Process-Maps)
 5. [Business Rules (backtest rules)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Business-Rules-(Backtest-Rules))
 6. [Backtest Results](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Backtest-Results-%E2%80%90-Draft)
-7. Business Requirements Document (BRD)
+7. [Business Requirements Document (BRD)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/BRD)
 8. Systems and Tools Inventory
 9. Functional and Non-Functional Requirements
 10. User Stories with Acceptance Criteria
