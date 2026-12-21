@@ -38,7 +38,7 @@ Success will be measured by the following:
 6. [Backtest Results](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Backtest-Results-%E2%80%90-Draft)
 7. [Business Requirements Document (BRD)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/BRD)
 8. [Systems and Tools Inventory](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Systems-&-Tools)
-9. Functional and Non-Functional Requirements
+9. [Functional and Non-Functional Requirements](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Functional-and-Non%E2%80%90Functional-Requirements)
 10. User Stories with Acceptance Criteria
 11. Data Flow Diagram and Data Dictionary
 12. KPI Dashboard (Power BI)
