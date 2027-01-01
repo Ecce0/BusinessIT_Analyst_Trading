@@ -2,6 +2,24 @@
 
 An on-going portfolio project that uses business and IT analysis to evaluate whether my trading hobby can become a sustainable small business (Phase 1 deadline 12-31-26; Phase 2 deadline 1-31-27).
 
+## Key Findings
+**Recommendation: Conditional Go.** Paper trade for 45 days before risking capital.
+
+| Business Objective | Target | Result | Met? |
+|---|---|---|---|
+| Monthly net profit | $2,000 per month | Best month: $961 | ❌ |
+| Profit factor | 2.0 or higher | 2.95 | ✅ |
+| Max drawdown | No larger than $750 | $333 | ✅ |
+| Daily loss limit | No day below -$250 | Worst day: -$112 | ✅ |
+
+- The strategy was profitable in backtesting ($1,434 over 3 months, 31 trades) but didn't reach the $2k/month income goal.
+- Results improved each month (-$162, $636, $961), but 3 months in a mostly falling market isn't enough to prove the strategy will hold up.
+- Next step: 45 days of paper trading with unchanged rules, then a final go/no-go decision.
+
+📊 [View the interactive KPI Dashboard](https://public.tableau.com/app/profile/erica.collier/viz/TradingBusinessKPIDashboard/TradingBusinessKPIDashboardStrategyABacktest91113026?publish=yes) | 📄 [Read the full Go/No-Go Recommendation](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Go-No%E2%80%90Go-Recommendation-and-Lessons-Learned)
+
+**Project status:** Phase 1 complete (January 2027). Phase 2, SQL analysis, is next.
+
 ## Purpose
 The purpose of this project is to analyze an old intraday trading strategy I used and determine whether it could support a small trading business. It also gives hiring managers, employers, and recruiters an overview of my Business + IT Analysis skills and shows that I can help a company improve how its business runs.
 
