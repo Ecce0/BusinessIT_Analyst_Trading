@@ -43,7 +43,7 @@ Success will be measured by the following:
 11. [Data Flow Diagram and Data Dictionary](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Data-Flow-Diagram-and-Data-Dictionary)
 12. [KPI Dashboard (Tableau Public)](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/KPI-Dashboard-(Tableau-Public))
 13. [Risk Register](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Risk-Register)
-14. Go/No-Go Recommendation and Lessons Learned
+14. [Go/No-Go Recommendation and Lessons Learned](https://github.com/Ecce0/BusinessIT_Analyst_Trading/wiki/Go-No%E2%80%90Go-Recommendation-and-Lessons-Learned)
 
 ## Tools
 - Pine Script / TradingView
